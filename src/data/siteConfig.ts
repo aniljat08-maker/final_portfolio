@@ -33,9 +33,9 @@ export const siteConfig = {
     { step: '04', title: 'Support', desc: 'Launch ke baad chhote changes mein madad.' },
   ],
   pricing: [
-    { name: 'Starter', price: '₹4,999', desc: 'Naye business ke liye', features: ['1 page website', 'Mobile responsive', 'WhatsApp + Call button', '1 revision'], highlight: false },
-    { name: 'Business', price: '₹9,999', desc: 'Sabse popular', features: ['5 sections tak', 'Gallery + Map', 'Basic SEO', '2 revisions'], highlight: true },
-    { name: 'Premium 3D', price: '₹19,999', desc: 'Sabse alag dikhne ke liye', features: ['3D design', 'Booking form', 'SEO setup', '3 revisions'], highlight: false },
+    { name: 'Starter', price: '₹2,999', desc: 'Naye business ke liye', features: ['1 page website', 'Mobile responsive', 'WhatsApp + Call button', '1 revision'], highlight: false },
+    { name: 'Business', price: '₹5,999', desc: 'Sabse popular', features: ['5 sections tak', 'Gallery + Map', 'Basic SEO', '2 revisions'], highlight: true },
+    { name: 'Premium 3D', price: '₹10,999', desc: 'Sabse alag dikhne ke liye', features: ['3D design', 'Booking form', 'SEO setup', '3 revisions'], highlight: false },
   ],
   // SAMPLE text. Live karne se pehle asli client reviews daalein, ya [] kar dein (section chhup jayega)
   testimonials: [
