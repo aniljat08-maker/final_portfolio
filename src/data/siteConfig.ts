@@ -5,8 +5,8 @@ export const siteConfig = {
   role: 'Freelance Web Developer',
   tagline: 'Main Indian businesses ke liye modern 3D websites banata hoon — jo customer laate hain.',
   city: 'Rajkot, Gujarat',
-  phone: '+91-9173307307',
-  whatsapp: '+91-9173307307',
+  phone: '9173307307',
+  whatsapp: '9173307307',
   email: 'jatanil7307@gmail.com',
   // Sirf sach wale numbers rakhein
   stats: [
